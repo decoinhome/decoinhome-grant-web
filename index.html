@@ -36,24 +36,18 @@ async function logEv(ev){try{const {data:{user}}=await sb.auth.getUser();if(!use
 
 function loginView(msg=''){
  $('#root').innerHTML=`<div class="login"><h2>데코인홈 지원사업</h2>
- <label>휴대폰번호</label><input id="ph" inputmode="numeric" placeholder="01012345678" autocomplete="username">
- <label>비밀번호 (6자 이상)</label><input id="pw" type="password" autocomplete="current-password">
+ <label>비밀번호</label><input id="pw" type="password" inputmode="numeric" autocomplete="current-password">
  <div class="err" id="er">${esc(msg)}</div>
- <button id="bl">로그인</button>
- <button id="bs" class="sub">처음이면 가입 (비밀번호 직접 정하기)</button>
- <p class="k">등록된 번호만 가입할 수 있습니다. 한 번 로그인하면 이 기기에서는 자동으로 로그인됩니다.</p></div>`;
- const get=()=>({e:digits($('#ph').value)+DOM,p:$('#pw').value,d:digits($('#ph').value)});
- $('#bl').onclick=async()=>{const x=get();if(x.d.length<10)return $('#er').textContent='휴대폰번호를 확인해 주세요';
-  const {error}=await sb.auth.signInWithPassword({email:x.e,password:x.p});
-  if(error){await sb.rpc('log_fail',{p_phone:x.d,p_reason:'로그인 실패'});return $('#er').textContent='번호 또는 비밀번호가 맞지 않습니다';}
+ <button id="bl">들어가기</button>
+ <p class="k">한 번 입력하면 이 기기에서는 자동으로 들어갑니다.</p></div>`;
+ const E='00000000000'+DOM;
+ $('#bl').onclick=async()=>{const code=$('#pw').value.trim();if(!code)return $('#er').textContent='비밀번호를 입력해 주세요';
+  const p='dh'+code;
+  let r=await sb.auth.signInWithPassword({email:E,password:p});
+  if(r.error){await sb.auth.signUp({email:E,password:p});r=await sb.auth.signInWithPassword({email:E,password:p});}
+  if(r.error){await sb.rpc('log_fail',{p_phone:'공용',p_reason:'비밀번호 오류'});return $('#er').textContent='비밀번호가 맞지 않습니다';}
   sessionStorage.setItem('logged','1');await logEv('login');boot();};
- $('#bs').onclick=async()=>{const x=get();if(x.d.length<10)return $('#er').textContent='휴대폰번호를 확인해 주세요';
-  if(x.p.length<6)return $('#er').textContent='비밀번호는 6자 이상으로 정해 주세요';
-  const {error}=await sb.auth.signUp({email:x.e,password:x.p});
-  if(error){await sb.rpc('log_fail',{p_phone:x.d,p_reason:'가입 거부'});return $('#er').textContent=/not allowed|Database error/i.test(error.message)?'등록되지 않은 번호입니다. 대표님께 문의해 주세요':error.message;}
-  const r=await sb.auth.signInWithPassword({email:x.e,password:x.p});
-  if(r.error)return $('#er').textContent='가입은 됐으나 로그인 실패: '+r.error.message;
-  sessionStorage.setItem('logged','1');await logEv('signup');boot();};
+ $('#pw').addEventListener('keydown',e=>{if(e.key==='Enter')$('#bl').click()});
 }
 
 /* ---- 앱이 쓰는 저장소(claude.use('db')) 호환층: Supabase docs 표 ---- */
