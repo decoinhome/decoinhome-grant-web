@@ -90,7 +90,8 @@ async function boot(){
  const role=(p&&p.role)==='admin'?'admin':(nm==='배강'?'bk':'staff');
  const name=role==='admin'?'대표':nm;
  try{localStorage.setItem('jw_user',JSON.stringify({name,role,at:Date.now()}));localStorage.setItem('jw_me',name);localStorage.setItem('jw_unlock',String(Date.now()+30*864e5));sessionStorage.setItem('jw_unlock','1');}catch(e){}
- const {data:app,error}=await sb.from('docs').select('data').eq('coll','_app').eq('id','v55').maybeSingle();
+ let {data:app,error}=await sb.from('docs').select('data').eq('coll','_app').eq('id','v56').maybeSingle();
+ if(!app&&!error){({data:app,error}=await sb.from('docs').select('data').eq('coll','_app').eq('id','v55').maybeSingle())}
  if(error||!app){$('#root').innerHTML='<div class="login"><p class="err">앱 본체를 불러오지 못했습니다. 대표님께 알려 주세요.</p><button id="bo">로그아웃</button></div>';$('#bo').onclick=async()=>{await sb.auth.signOut();location.reload()};return}
  sb.auth.onAuthStateChange(ev=>{if(ev==='SIGNED_OUT')location.reload()});
  document.open();document.write(app.data.html);document.close();
