@@ -3091,7 +3091,7 @@ Bot.prototype.done=function(r,keep){
  if(r.human&&!this.open()&&!this.told&&(CLAIM.test(r.id)||this.when()===2||r.id==='unknown'||r.id==='person'||/when|rush/.test(r.id))){this.told=1;r.text+=this.when()===2?'\n지금은 점심시간(12시 30분~1시 30분)이라 카톡이 더 빨라요.':'\n지금은 영업시간이 아니라서, 카톡에 남겨 두시면 아침 10시부터 답해 드려요.'}
  r.first=this.open()&&!/^(price|biz|budget|office_price)/.test(r.id)&&!/카톡으로|카카오채널로/.test(r.text)?'tel':'kakao';return r};
 /* 두 가지를 한 번에 물으면 둘 다 답한다 */
-Bot.prototype.say=function(raw){this.lraw=raw;
+Bot.prototype.say=function(raw){raw=String(raw).replace(/(작은\s*방)\s*([2-4])(?!\d|개|번|평|층|m|M|미터|곳|칸|창)/g,'$1 $2개');this.lraw=raw;
  const ps=raw.split(/[?!.\n]+|그리고\s/).map(x=>x.trim()).filter(x=>sq(x).length>=5);
  if(ps.length===2&&!/01\d/.test(raw)){const a=classify(ps[0],this.prev)[0],b=classify(ps[1],a[0])[0];
   if(a[0]!==b[0]&&a[1]>.45&&b[1]>.45&&!CLAIM.test(a[0]+b[0])&&!/^(c_|hi|thanks|bye|confused|offtopic|person|hold)/.test(a[0])&&!/^(c_|hi|thanks|bye|confused|offtopic|person|hold)/.test(b[0])){const x=this.one(ps[0]),y=this.one(ps[1]);return Object.assign(y,{text:x.text+'\n\n'+y.text,human:x.human||y.human,ids:[x.id,y.id]})}
