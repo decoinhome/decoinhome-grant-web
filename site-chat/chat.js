@@ -47,7 +47,7 @@ uz:{ask:'Savol',title:'Sizga qanday yordam beraylik?',sub:'Quyidagi savollardan 
 ['as','Kafolat qancha?','Jalyuzi va rulonli pardalar: 5 yil.\nElektr motor: 1 yil.\nParda matosiga kafolat yo‘q, lekin o‘rnatishdan kelib chiqqan nosozlikni darhol tuzatamiz.']]}
 };
 var LG=(location.pathname.match(/^\/(en|zh|ja|vi|ru|th|uz)(\/|$)/)||[])[1],T=LG&&L10N[LG];
-var BASE=(document.currentScript&&document.currentScript.src||'').replace(/[^\/]*$/,''),VER='138a1e73',KA='http://pf.kakao.com/_HJYxkb/chat';
+var BASE=(document.currentScript&&document.currentScript.src||'').replace(/[^\/]*$/,''),VER='3867c98e',KA='http://pf.kakao.com/_HJYxkb/chat';
 var ICON=`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 4h13A2.5 2.5 0 0 1 21 6.500v8a2.500 2.500 0 0 1-2.500 2.500H12l-4.500 3.800V17h-2A2.500 2.500 0 0 1 3 14.500v-8A2.500 2.500 0 0 1 5.500 4z"/><path d="M9.900 8.600a2.150 2.150 0 1 1 3.100 1.950c-.7.35-1 .75-1 1.450"/><circle cx="12" cy="14.200" r=".55" fill="currentColor"/></svg>`,X='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>';
 var bot=null,timer=0,tipT=0,loading=null,root,host,btns=[],bads=[],tipEl,last=null,hist=[],from='';
 function $(i){return root.getElementById(i)}
