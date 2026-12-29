@@ -142,7 +142,9 @@ html.dihu-typing .dihq-t{display:none!important}
 @media(min-width:768px){.dihq-t{left:auto;right:28px;bottom:auto;top:auto}}
 /* 폰 첫 화면: 사진을 아래 줄까지 채워 작은 상담창이 글자를 가리지 않게 하고, 좁은 폰에서 윗줄 메뉴가 잘리지 않게 한다 */
 @media(max-width:767px){html .dih-hero{height:min(700px,max(520px,calc(100lvh - 152px)))}}
-@media(max-width:359px){#mobile_carousel_menu_0 a._fade_link{padding-left:0!important;padding-right:0!important}#mobile_carousel_menu_0{padding-left:1px!important;padding-right:0!important}}
+@media(max-width:767px){#mobile_carousel_menu_0 .nav-item>a{padding-top:0!important;padding-bottom:0!important}.dih-ls-mo{position:fixed!important}}
+@media(max-width:479px){#mobile_carousel_menu_0{display:flex;justify-content:space-between;padding:0 12px!important}#mobile_carousel_menu_0 .nav-item{flex:none}#mobile_carousel_menu_0 .nav-item:before{display:none}#mobile_carousel_menu_0 .nav-item>a{padding-left:0!important;padding-right:0!important}#mobile_carousel_menu_0 .plain_name{padding:0!important;margin:0!important}}
+@media(max-width:359px){#mobile_carousel_menu_0 .nav-item>a{font-size:11.2px!important}}
 @media print{.dihq-m,.dihq-p,.dihq-t{display:none!important}}`;document.head.append(s);var n=0,iv=setInterval(function(){if(place()&&n>3||++n>40)clearInterval(iv)},250);place();
  function go(){setTimeout(function(){loadNew().catch(function(){bad=1;place()})},600)}document.readyState==='complete'?go():addEventListener('load',go);
  setTimeout(function(){if(!window.DecoChat&&(!root||$('app').hidden)&&btns.length&&!(Date.now()-(+mem.get('dihq_seen')||0)<30*864e5)&&!document.documentElement.classList.contains('dihu-typing')){tip(T?T.tip:'가격이 궁금하세요? 눌러 보세요');mem.set('dihq_seen',Date.now())}},10000)}
