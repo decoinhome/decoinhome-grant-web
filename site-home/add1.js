@@ -3,6 +3,7 @@
 (function(){
 var p=location.pathname.replace(/\/+$/,'');
 var g=/^\/(en|zh|ja|vi|ru|th|uz)$/.exec(p);
+if(p===''||/^\/(index|home|Service|price|company|en|zh|ja|vi|ru|th|uz)$/.test(p)){var k=document.createElement('script');k.src='https://decoinhome.github.io/decoinhome-grant-web/site-home/types.js';document.head.appendChild(k)}
 if(g){var z=document.createElement('script');z.src='https://decoinhome.github.io/decoinhome-grant-web/site-home/add1-'+g[1]+'.js';document.head.appendChild(z);return}
 if(p===''||/^\/(index|home|(changwon|jinju|busan|yangsan)-curtain-blind)$/.test(p)){var w=document.createElement('script');w.src='https://decoinhome.github.io/decoinhome-grant-web/site-home/blog.js';document.head.appendChild(w)}
 if(p!==''&&p!=='/index'&&p!=='/home')return;
