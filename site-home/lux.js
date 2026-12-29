@@ -17,7 +17,7 @@ var act=-1,dead=0,W=4000;
 L.forEach(function(p){p.ok=0;p.sk=0;p.c=-1;p.on=0});
 function say(p,o){try{p.f.contentWindow.postMessage(JSON.stringify(o),'*')}catch(e){}}
 function cmd(p,n,a){say(p,{event:'command',func:n,args:a||[]})}
-function vis(p,v){if(p.on!==v){p.on=v;p.f.style.opacity=v}}
+function vis(p,v){if(p.on!==v){p.on=v;p.f.style.transitionDelay=v?'0s':'.6s';p.f.style.opacity=v}}
 function back(p){p.sk=Date.now();p.c=-1;cmd(p,'seekTo',[p.s,true])}
 function ready(p){return p.sk&&Date.now()-p.sk>W&&p.c>=0&&p.c<p.e-1.5}
 var n=0,hs=setInterval(function(){if(dead)return clearInterval(hs);L.forEach(function(p,i){if(!p.ok)say(p,{event:'listening',id:'lux'+i})});if(++n>80||L.every(function(p){return p.ok}))clearInterval(hs)},500);
