@@ -31,7 +31,7 @@ if(document.getElementById('dih-bp'))return;
 var at=main?document.querySelector('.dih-pf .dih-pf__blog'):document.getElementById('blog-reviews');if(!at)return;
 var s=document.createElement('style');s.textContent=c;document.head.appendChild(s);
 var d=document.createElement(main?'div':'section');d.id='dih-bp';d.className=main?'m':'r';
-d.innerHTML='<div class="x"><h3>블로그로 자세히 보는 시공 이야기</h3><div class="'+(z?'z':'g n'+M.length)+'">'+o.map(function(k,n){var a=P[k];return '<a'+(z&&n>1?' class="s"':'')+' href="'+B+a[1]+'" target="_blank" rel="noopener"><img src="'+I+a[0]+'.jpg" alt="'+a[3]+' '+a[4]+'" loading="lazy" width="720" height="540"><span><small>'+a[2]+'</small><b>'+a[3]+'</b><em>'+a[4]+'</em><i>블로그에서 보기</i></span></a>'}).join('')+'</div></div>';
+d.innerHTML='<div class="x"><h3>블로그로 자세히 보는 시공 이야기</h3><div class="'+(z?'z':'g n'+M.length)+'">'+o.map(function(k,n){var a=P[k];return '<a'+(z&&n>1?' class="s"':'')+' href="'+B+a[1]+'" target="_blank" rel="noopener"><img src="'+I+(z&&(k===1||k===2)?a[0].replace('c','d'):a[0])+'.jpg" alt="'+a[3]+' '+a[4]+'" loading="lazy" width="720" height="540"><span><small>'+a[2]+'</small><b>'+a[3]+'</b><em>'+a[4]+'</em><i>블로그에서 보기</i></span></a>'}).join('')+'</div></div>';
 at.parentNode.insertBefore(d,at)}
 go();if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);
 })();
