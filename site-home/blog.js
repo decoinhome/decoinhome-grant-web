@@ -14,9 +14,9 @@ var P=[
 ['j1','tenyearswar/224490096139','진주 가좌 · 40평','풍경채','거실 쉬폰 커튼'],
 ['j2','tenyearswar/224452194862','진주 정촌 · 33평','대경파미르','거실 쉬폰 커튼'],
 ['j3','tenyearswar/224452194862','진주 정촌 · 33평','대경파미르','거실 쉬폰 커튼']];
-var p=location.pathname.replace(/\/+$/,''),H=[0,8,3,1,window.DIHJ||9],M={'':H,'/index':H,'/home':H,'/changwon-curtain-blind':[4,3,1,6],'/jinju-curtain-blind':[2,5],'/busan-curtain-blind':[8,7],'/yangsan-curtain-blind':[0]}[p];
+var p=location.pathname.replace(/\/+$/,''),H=[0,8,3,1,window.DIHJ||9],M={'':H,'/index':H,'/home':H,'/changwon-curtain-blind':[4,3,1,6],'/jinju-curtain-blind':[9,11,2,5],'/busan-curtain-blind':[8,7],'/yangsan-curtain-blind':[0]}[p];
 if(!M||document.getElementById('dih-bp'))return;
-var main=M===H,z=M.length>1,o=M,room=window.DIHBP!=='a';
+var main=M===H,z=M.length>1,o=M,room=window.DIHBP==='b';
 var c='#dih-bp{font-family:"Noto Sans KR",sans-serif;color:#1e2124;text-align:left}#dih-bp *{box-sizing:border-box;word-break:keep-all;letter-spacing:normal}'
 +'#dih-bp.m{margin:72px 0 0}#dih-bp.r{background:#fff;padding:88px 20px 72px}#dih-bp .x{max-width:1051px;margin:auto}#dih-bp.m .x{max-width:none}'
 +'#dih-bp h3{font:400 34px/1.4 "Noto Serif KR",serif;margin:0 0 30px;padding:0;color:#1e2124}'
