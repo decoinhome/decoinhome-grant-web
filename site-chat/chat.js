@@ -7,47 +7,47 @@ en:{ask:'Ask',title:'How can we help?',sub:'Choose a question below.',tel:'Call'
 ['price','How much does it cost?','Typical ranges for a mid-size apartment, VAT included.\n· Living room sheers|₩190,000–510,000\n· Bedroom blackout|₩100,000–610,000\n· Small room combi blind|₩65,000–310,000\n· Small room roller blind|₩55,000–300,000\nThe exact price depends on window size and fabric. Send us photos of your windows for a quote.'],
 ['visit','Is the home visit free?','Yes. Consultation, measuring and the quote are all free.\nWe visit all of Busan and Gyeongnam. For other areas, please tell us your address first.'],
 ['product','What suits my room?','Living room: sheer curtains for soft light.\nBedroom: blackout curtains.\nSmall rooms: combi blinds.\nKitchen: aluminium or roller blinds, which are easy to wipe.'],
-['work','How long does it take?','Making takes 4 to 14 days after we measure.\nInstallation is free when the products cost ₩150,000 or more. Below that it is ₩20,000.'],
+['work','How long does it take?','Making takes 4 to 14 days after we measure, not counting weekends and public holidays.\nInstallation is free when the products cost ₩150,000 or more. Below that it is ₩20,000.'],
 ['as','What is the warranty?','Blinds: 5 years.\nMotors: 1 year.\nCurtain fabric is not covered, but we promptly fix any problem caused by our installation.']]},
 zh:{ask:'咨询',title:'有什么可以帮您？',sub:'请选择您想了解的问题。',tel:'电话',mail:'邮件咨询',big:'放大文字',reset:'重新开始',close:'关闭',tip:'想了解价格？点这里咨询。',as:'卷帘·百叶<br>5年免费售后',asc:'每日营业 · 免费报价 →',telx:'电话 1566-2143（韩语）',mailx:'发送邮件咨询',more:'其他问题',q:[
 ['price','大概需要多少钱？','以下为中等面积公寓的大致价格，已含增值税。\n· 客厅纱帘|19万–51万韩元\n· 卧室遮光帘|10万–61万韩元\n· 小房间双层卷帘|6.5万–31万韩元\n· 小房间卷帘|5.5万–30万韩元\n准确价格取决于窗户尺寸和面料。请发送窗户照片，我们为您报价。'],
 ['visit','上门测量收费吗？','不收费。咨询、测量和报价全部免费。\n釜山和庆南全境均可上门。其他地区请先告知地址，由我们确认。'],
 ['product','我的房间适合哪一种？','客厅：光线柔和的纱帘。\n卧室：遮光帘。\n小房间：双层卷帘。\n厨房：容易擦拭的铝百叶或卷帘。'],
-['work','需要多长时间？','测量后制作需要4至14天。\n产品金额满15万韩元免安装费，不足15万韩元收取2万韩元。'],
+['work','需要多长时间？','测量后制作需要4至14天（不含周末和公休日）。\n产品金额满15万韩元免安装费，不足15万韩元收取2万韩元。'],
 ['as','售后保修多久？','卷帘·百叶：5年。\n电机：1年。\n窗帘面料不在保修范围内，但因安装造成的问题，我们会及时处理。']]},
 ja:{ask:'質問する',title:'ご用件をお選びください',sub:'知りたい項目を押してください。',tel:'電話',mail:'メール相談',big:'文字を大きく',reset:'最初から',close:'閉じる',tip:'価格のご質問はこちらから',as:'ブラインド<br>5年無償サービス',asc:'年中無休 · 無料見積もり →',telx:'電話 1566-2143（韓国語）',mailx:'メールで相談する',more:'ほかの質問',q:[
 ['price','価格はどのくらいですか','中くらいの広さのマンションの目安です。付加価値税込みです。\n· リビングのレース|19万〜51万ウォン\n· 寝室の遮光カーテン|10万〜61万ウォン\n· 小部屋の調光ロールスクリーン|6.5万〜31万ウォン\n· 小部屋のロールスクリーン|5.5万〜30万ウォン\n正確な金額は窓のサイズと生地で決まります。窓の写真をお送りいただければお見積もりします。'],
 ['visit','訪問採寸は無料ですか','はい。ご相談、採寸、お見積もりはすべて無料です。\n釜山と慶南は全域に伺います。そのほかの地域は、先に住所をお知らせください。'],
 ['product','部屋に合う製品は','リビング：光がやわらかいレースカーテン\n寝室：遮光カーテン\n小部屋：調光ロールスクリーン\nキッチン：拭きやすいアルミブラインドやロールスクリーン'],
-['work','どのくらいかかりますか','採寸のあと、製作に4〜14日かかります。\n製品代が15万ウォン以上なら取り付けは無料、15万ウォン未満は2万ウォンです。'],
+['work','どのくらいかかりますか','採寸のあと、土日祝日を除いて4〜14日かかります。\n製品代が15万ウォン以上なら取り付けは無料、15万ウォン未満は2万ウォンです。'],
 ['as','保証はありますか','ブラインド：5年\n電動モーター：1年\nカーテン生地は対象外ですが、取り付けが原因の不具合はすぐに対応します。']]},
 vi:{ask:'Hỏi ngay',title:'Chúng tôi giúp gì cho bạn?',sub:'Hãy chọn câu hỏi bên dưới.',tel:'Gọi',mail:'Gửi email',big:'Chữ lớn hơn',reset:'Từ đầu',close:'Đóng',tip:'Bạn muốn biết giá? Hỏi tại đây.',as:'Rèm cuốn, rèm lá<br>bảo hành 5 năm',asc:'Mở cửa mỗi ngày · Báo giá miễn phí →',telx:'Điện thoại 1566-2143 (tiếng Hàn)',mailx:'Gửi email cho chúng tôi',more:'Câu hỏi khác',q:[
 ['price','Giá khoảng bao nhiêu?','Mức giá tham khảo cho căn hộ cỡ vừa, đã gồm VAT.\n· Rèm voan phòng khách|190.000–510.000 won\n· Rèm cản sáng phòng ngủ|100.000–610.000 won\n· Rèm cầu vồng phòng nhỏ|65.000–310.000 won\n· Rèm cuốn phòng nhỏ|55.000–300.000 won\nGiá chính xác tùy kích thước cửa sổ và loại vải. Hãy gửi ảnh cửa sổ để nhận báo giá.'],
 ['visit','Đến nhà đo có mất phí không?','Không. Tư vấn, đo đạc và báo giá đều miễn phí.\nChúng tôi đến mọi nơi ở Busan và Gyeongnam. Khu vực khác, vui lòng cho biết địa chỉ trước.'],
 ['product','Phòng tôi hợp loại nào?','Phòng khách: rèm voan, ánh sáng dịu.\nPhòng ngủ: rèm cản sáng.\nPhòng nhỏ: rèm cầu vồng.\nBếp: rèm nhôm hoặc rèm cuốn, dễ lau chùi.'],
-['work','Mất bao lâu?','Sau khi đo, sản xuất mất 4 đến 14 ngày.\nMiễn phí lắp đặt nếu sản phẩm từ 150.000 won. Dưới mức đó, phí là 20.000 won.'],
+['work','Mất bao lâu?','Sau khi đo, sản xuất mất 4 đến 14 ngày, không tính cuối tuần và ngày lễ.\nMiễn phí lắp đặt nếu sản phẩm từ 150.000 won. Dưới mức đó, phí là 20.000 won.'],
 ['as','Bảo hành bao lâu?','Rèm cuốn, rèm lá: 5 năm.\nMô-tơ: 1 năm.\nVải rèm không được bảo hành, nhưng lỗi do lắp đặt sẽ được xử lý ngay.']]},
 ru:{ask:'Вопрос',title:'Чем мы можем помочь?',sub:'Выберите вопрос ниже.',tel:'Звонок',mail:'Написать',big:'Крупнее текст',reset:'Сначала',close:'Закрыть',tip:'Вопрос о цене? Спросите здесь.',as:'Жалюзи<br>5 лет сервиса',asc:'Ежедневно · Смета бесплатно →',telx:'Телефон 1566-2143 (на корейском)',mailx:'Написать на почту',more:'Другие вопросы',q:[
 ['price','Сколько это стоит?','Примерные цены для квартиры среднего размера, НДС включён.\n· Тюль в гостиную|190 000–510 000 вон\n· Блэкаут в спальню|100 000–610 000 вон\n· Шторы «день-ночь»|65 000–310 000 вон\n· Рулонная штора|55 000–300 000 вон\nТочная цена зависит от размера окна и ткани. Пришлите фото окон, и мы подготовим смету.'],
 ['visit','Замер бесплатный?','Да. Консультация, замер и смета бесплатны.\nМы выезжаем по всему Пусану и Кёнсан-Намдо. Для других районов сначала сообщите адрес.'],
 ['product','Что подойдёт моей комнате?','Гостиная: тюль, мягкий свет.\nСпальня: блэкаут.\nНебольшие комнаты: шторы «день-ночь».\nКухня: алюминиевые жалюзи или рулонные шторы, их легко протирать.'],
-['work','Сколько времени займёт?','Изготовление занимает 4–14 дней после замера.\nМонтаж бесплатный при заказе от 150 000 вон. При меньшей сумме он стоит 20 000 вон.'],
+['work','Сколько времени займёт?','Изготовление занимает 4–14 дней после замера, не считая выходных и праздников.\nМонтаж бесплатный при заказе от 150 000 вон. При меньшей сумме он стоит 20 000 вон.'],
 ['as','Какая гарантия?','Жалюзи и рулонные шторы: 5 лет.\nЭлектропривод: 1 год.\nНа ткань штор гарантии нет, но проблемы из-за монтажа мы устраняем сразу.']]},
 th:{ask:'สอบถาม',title:'ให้เราช่วยเรื่องใดดี',sub:'เลือกคำถามด้านล่างได้เลย',tel:'โทร',mail:'อีเมล',big:'ตัวอักษรใหญ่ขึ้น',reset:'เริ่มใหม่',close:'ปิด',tip:'อยากทราบราคา ถามได้ที่นี่',as:'ม่านม้วนและมู่ลี่<br>บริการฟรี 5 ปี',asc:'เปิดทุกวัน · ประเมินราคาฟรี →',telx:'โทร 1566-2143 (ภาษาเกาหลี)',mailx:'ส่งอีเมลถึงเรา',more:'คำถามอื่น',q:[
 ['price','ราคาประมาณเท่าไร','ราคาโดยประมาณสำหรับอพาร์ตเมนต์ขนาดกลาง รวมภาษีมูลค่าเพิ่มแล้ว\n· ม่านโปร่งห้องนั่งเล่น|190,000–510,000 วอน\n· ม่านกันแสงห้องนอน|100,000–610,000 วอน\n· ม่านม้วนสลับโปร่งทึบ ห้องเล็ก|65,000–310,000 วอน\n· ม่านม้วน ห้องเล็ก|55,000–300,000 วอน\nราคาจริงขึ้นอยู่กับขนาดหน้าต่างและผ้า ส่งรูปหน้าต่างมาเพื่อขอใบเสนอราคาได้'],
 ['visit','วัดพื้นที่ถึงบ้านฟรีไหม','ฟรี ทั้งการให้คำปรึกษา การวัด และใบเสนอราคา\nเราไปได้ทั่วปูซานและคย็องซังใต้ พื้นที่อื่นโปรดแจ้งที่อยู่ก่อน'],
 ['product','ห้องของฉันเหมาะกับแบบไหน','ห้องนั่งเล่น: ม่านโปร่ง แสงนุ่มนวล\nห้องนอน: ม่านกันแสง\nห้องเล็ก: ม่านม้วนสลับโปร่งทึบ\nห้องครัว: มู่ลี่อะลูมิเนียมหรือม่านม้วน เช็ดง่าย'],
-['work','ใช้เวลานานเท่าไร','หลังวัดพื้นที่ ใช้เวลาผลิต 4 ถึง 14 วัน\nติดตั้งฟรีเมื่อสินค้าราคา 150,000 วอนขึ้นไป หากต่ำกว่านั้นคิดค่าติดตั้ง 20,000 วอน'],
+['work','ใช้เวลานานเท่าไร','หลังวัดพื้นที่ ใช้เวลาผลิต 4 ถึง 14 วัน ไม่นับเสาร์อาทิตย์และวันหยุดนักขัตฤกษ์\nติดตั้งฟรีเมื่อสินค้าราคา 150,000 วอนขึ้นไป หากต่ำกว่านั้นคิดค่าติดตั้ง 20,000 วอน'],
 ['as','รับประกันนานเท่าไร','ม่านม้วนและมู่ลี่: 5 ปี\nมอเตอร์: 1 ปี\nผ้าม่านไม่อยู่ในการรับประกัน แต่ปัญหาจากการติดตั้งเราจะแก้ไขทันที']]},
 uz:{ask:'Savol',title:'Sizga qanday yordam beraylik?',sub:'Quyidagi savollardan birini tanlang.',tel:'Telefon',mail:'Email yozish',big:'Kattaroq matn',reset:'Boshidan',close:'Yopish',tip:'Narxni bilmoqchimisiz? Shu yerda so‘rang.',as:'Jalyuzi<br>5 yil bepul servis',asc:'Har kuni · Bepul smeta →',telx:'Telefon 1566-2143 (koreys tilida)',mailx:'Email orqali yozish',more:'Boshqa savollar',q:[
 ['price','Narxi qancha?','O‘rtacha kattalikdagi kvartira uchun taxminiy narxlar, QQS bilan.\n· Mehmonxona tyuli|190 000–510 000 von\n· Yotoqxona qorong‘i pardasi|100 000–610 000 von\n· Kichik xona «kun-tun» pardasi|65 000–310 000 von\n· Kichik xona rulonli pardasi|55 000–300 000 von\nAniq narx deraza o‘lchami va matoga bog‘liq. Smeta uchun deraza suratini yuboring.'],
 ['visit','Uyga kelib o‘lchash bepulmi?','Ha. Maslahat, o‘lchash va smeta bepul.\nBusan va Gyeongnamning hamma joyiga boramiz. Boshqa hududlar uchun avval manzilni yozing.'],
 ['product','Xonamga qaysi biri mos?','Mehmonxona: tyul, yumshoq yorug‘lik.\nYotoqxona: yorug‘lik o‘tkazmaydigan parda.\nKichik xonalar: «kun-tun» pardasi.\nOshxona: artish oson bo‘lgan alyuminiy jalyuzi yoki rulonli parda.'],
-['work','Qancha vaqt ketadi?','O‘lchashdan keyin tayyorlash 4–14 kun davom etadi.\nMahsulot 150 000 vondan boshlab o‘rnatish bepul. Undan kam bo‘lsa, 20 000 von.'],
+['work','Qancha vaqt ketadi?','O‘lchashdan keyin tayyorlash dam olish va bayram kunlarisiz 4–14 kun davom etadi.\nMahsulot 150 000 vondan boshlab o‘rnatish bepul. Undan kam bo‘lsa, 20 000 von.'],
 ['as','Kafolat qancha?','Jalyuzi va rulonli pardalar: 5 yil.\nElektr motor: 1 yil.\nParda matosiga kafolat yo‘q, lekin o‘rnatishdan kelib chiqqan nosozlikni darhol tuzatamiz.']]}
 };
 var LG=(location.pathname.match(/^\/(en|zh|ja|vi|ru|th|uz)(\/|$)/)||[])[1],T=LG&&L10N[LG];
-var BASE=(document.currentScript&&document.currentScript.src||'').replace(/[^\/]*$/,''),VER='2672a149',KA='http://pf.kakao.com/_HJYxkb/chat';
+var BASE=(document.currentScript&&document.currentScript.src||'').replace(/[^\/]*$/,''),VER='0a18587a',KA='http://pf.kakao.com/_HJYxkb/chat';
 var ICON=`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 4h13A2.5 2.5 0 0 1 21 6.500v8a2.500 2.500 0 0 1-2.500 2.500H12l-4.500 3.800V17h-2A2.500 2.500 0 0 1 3 14.500v-8A2.500 2.500 0 0 1 5.500 4z"/><path d="M9.900 8.600a2.150 2.150 0 1 1 3.100 1.950c-.7.35-1 .75-1 1.450"/><circle cx="12" cy="14.200" r=".55" fill="currentColor"/></svg>`,X='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>';
 var bot=null,timer=0,tipT=0,loading=null,root,host,btns=[],bads=[],tipEl,last=null,hist=[],from='';
 function $(i){return root.getElementById(i)}
@@ -59,7 +59,7 @@ try{hist=JSON.parse(sessionStorage.getItem('dihq_h'+(LG||''))||'[]')}catch(e){}
 /* 질문 주제만 센다. 손님이 쓴 글은 보내지 않는다 */
 var TOP=[['unknown',/^(unknown|confused)$/],['complaint',/^(c_|motor_fix|other_fix|order_status)/],['price',/^(price|budget|discount|small|fee|visitfee|cheapest|office_price|quote|biz|remove_cost)/],['as',/^as_/],['pay',/^(pay|receipt|contract)/],['case',/^(danji|gal|trust|same|see_real)/],['visit',/^(measure|meas_|home_time|hsched|visit|book|store|where_me|near_ask|park|area|hours|arrive|lead|movein|due|install|showroom|holiday|resched)/],['work',/^(drill|nohole|no_box|rail|length|len|remove|relocate|repair|high|box|hole|pipe|gyp|furn|dust_job)/],['care',/^(wash|dry|steam|wipe|clean|cycle|spin|bleach)/],['person',/^(person|callback|bot|privacy)/],['talk',/^(hi|thanks|bye|ack|chat|offtopic|wrong|ask|hold)/]];
 function topic(id){for(var i=0;i<TOP.length;i++)if(TOP[i][1].test(id||''))return TOP[i][0];return 'product'}
-var API='https://fmsilcpfkgdohrsvcpac.supabase.co/functions/v1/chat',NV='01d8dec7',nw=null,bad=0;
+var API='https://fmsilcpfkgdohrsvcpac.supabase.co/functions/v1/chat',NV='a7a76629',nw=null,bad=0;
 function loadNew(){if(window.DecoChat)return Promise.resolve();if(nw)return nw;return nw=new Promise(function(ok,no){var s=document.createElement('script');s.src=BASE+'decochat.js?v='+NV;s.dataset.api=API;s.dataset.button='0';s.dataset.learn='1';s.dataset.avoid='.dihx-mb,.dihx-fb';s.dataset.auto='1';s.dataset.form='.dih-cu';if(LG){s.dataset.lang=LG;s.dataset.mail=MAIL()}s.dataset.photos=BASE+'photos/photos.json?v='+NV;s.onload=function(){window.DecoChat?ok():no()};s.onerror=no;document.head.appendChild(s)}).catch(function(e){nw=null;throw e})}
 function open(e){e=e&&e.currentTarget;hideTip();bads.forEach(function(b){b.hidden=true});mem.set('dihq_seen',Date.now());loadNew().then(function(){window.DecoChat.open()},function(){openOld(e?{currentTarget:e}:0)})}
 function load(){if(window.DecoBot)return Promise.resolve();if(loading)return loading;return loading=new Promise(function(ok,no){var s=document.createElement('script');s.src=BASE+'bot.js?v='+VER;s.onload=function(){window.DecoBot?ok():no()};s.onerror=no;document.head.appendChild(s)}).catch(function(e){loading=null;throw e})}
