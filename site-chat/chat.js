@@ -59,7 +59,7 @@ try{hist=JSON.parse(sessionStorage.getItem('dihq_h'+(LG||''))||'[]')}catch(e){}
 /* 질문 주제만 센다. 손님이 쓴 글은 보내지 않는다 */
 var TOP=[['unknown',/^(unknown|confused)$/],['complaint',/^(c_|motor_fix|other_fix|order_status)/],['price',/^(price|budget|discount|small|fee|visitfee|cheapest|office_price|quote|biz|remove_cost)/],['as',/^as_/],['pay',/^(pay|receipt|contract)/],['case',/^(danji|gal|trust|same|see_real)/],['visit',/^(measure|meas_|home_time|hsched|visit|book|store|where_me|near_ask|park|area|hours|arrive|lead|movein|due|install|showroom|holiday|resched)/],['work',/^(drill|nohole|no_box|rail|length|len|remove|relocate|repair|high|box|hole|pipe|gyp|furn|dust_job)/],['care',/^(wash|dry|steam|wipe|clean|cycle|spin|bleach)/],['person',/^(person|callback|bot|privacy)/],['talk',/^(hi|thanks|bye|ack|chat|offtopic|wrong|ask|hold)/]];
 function topic(id){for(var i=0;i<TOP.length;i++)if(TOP[i][1].test(id||''))return TOP[i][0];return 'product'}
-var API='https://fmsilcpfkgdohrsvcpac.supabase.co/functions/v1/chat',NV='dfadcda0',nw=null,bad=0;
+var API='https://fmsilcpfkgdohrsvcpac.supabase.co/functions/v1/chat',NV='fecfc449',nw=null,bad=0;
 function loadNew(){if(window.DecoChat)return Promise.resolve();if(nw)return nw;return nw=new Promise(function(ok,no){var s=document.createElement('script');s.src=BASE+'decochat.js?v='+NV;s.dataset.api=API;s.dataset.button='0';s.dataset.learn='1';s.dataset.avoid='.dihx-mb,.dihx-fb';s.dataset.auto='1';s.dataset.form='.dih-cu';if(LG){s.dataset.lang=LG;s.dataset.mail=MAIL()}s.dataset.photos=BASE+'photos/photos.json?v='+NV;s.onload=function(){window.DecoChat?ok():no()};s.onerror=no;document.head.appendChild(s)}).catch(function(e){nw=null;throw e})}
 function open(e){e=e&&e.currentTarget;hideTip();bads.forEach(function(b){b.hidden=true});mem.set('dihq_seen',Date.now());loadNew().then(function(){window.DecoChat.open()},function(){openOld(e?{currentTarget:e}:0)})}
 function load(){if(window.DecoBot)return Promise.resolve();if(loading)return loading;return loading=new Promise(function(ok,no){var s=document.createElement('script');s.src=BASE+'bot.js?v='+VER;s.onload=function(){window.DecoBot?ok():no()};s.onerror=no;document.head.appendChild(s)}).catch(function(e){loading=null;throw e})}
@@ -127,7 +127,7 @@ function mk(c){var b=el('button',c);b.type='button';b.setAttribute('aria-haspopu
 function words(m,f){if(!T)return;var q=function(p,s){return p&&p.querySelector(s)},x;if(m&&!m.classList.contains('dihq-intl')){m.classList.add('dihq-intl');if(x=q(m,'a[href^="tel:"]'))x.textContent=T.tel;if(x=q(m,'a.m')){x.textContent=T.mail;x.href=MAIL()}if(x=q(m,'a.k'))x.textContent='KakaoTalk'}
  if(f&&!f.dataset.dihq){f.dataset.dihq=1;if(x=q(f,'.dihx-fb__t'))x.innerHTML=T.as;if(x=q(f,'.dihx-fb__c'))x.textContent=T.asc;if(x=q(f,'.dihx-fb__card'))x.href=MAIL();if(x=q(f,'.dihx-fb__k'))x.textContent='KakaoTalk'}
  document.querySelectorAll('.dihx-cta').forEach(function(c){if(c.textContent!==T.mail){c.textContent=T.mail;c.href=MAIL()}})}
-function place(){var m=document.querySelector('.dihx-mb'),f=document.querySelector('.dihx-fb');if(m&&!m.querySelector('.dihq-m')){var b=mk('dihq-m'),a=m.querySelector('a[href^="tel:"]');a?a.after(b):m.prepend(b);m.classList.add('dihq-on')}if(bad&&f&&!f.querySelector('.dihq-p'))f.prepend(mk('dihq-p'));words(m,f);return m&&f}
+function place(){var m=document.querySelector('.dihx-mb'),f=document.querySelector('.dihx-fb');if(bad&&m&&!m.querySelector('.dihq-m')){var b=mk('dihq-m'),a=m.querySelector('a[href^="tel:"]');a?a.after(b):m.prepend(b);m.classList.add('dihq-on')}if(bad&&f&&!f.querySelector('.dihq-p'))f.prepend(mk('dihq-p'));words(m,f);return m&&f}
 function init(){var s=el('style');s.id='dihq-css';s.textContent=`.dihq-m,.dihq-p{all:unset;box-sizing:border-box;cursor:pointer;font-family:"Noto Sans KR",sans-serif;background:#F5EEDD!important;color:#231815!important;position:relative}
 .dihq-m{flex:1 1 0;min-width:0;min-height:56px;display:flex!important;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:13.5px;font-weight:600;line-height:1.2;white-space:nowrap}
 .dihq-p{display:flex;align-items:center;justify-content:center;gap:9px;height:54px;font-size:16px;font-weight:600;letter-spacing:.02em;box-shadow:0 8px 20px rgba(0,0,0,.12);white-space:nowrap}
@@ -140,6 +140,9 @@ function init(){var s=el('style');s.id='dihq-css';s.textContent=`.dihq-m,.dihq-p
 html.dihu-typing .dihq-t{display:none!important}
 @media(min-width:992px){body:has(.dih-cu) .dihq-p{display:none}}
 @media(min-width:768px){.dihq-t{left:auto;right:28px;bottom:auto;top:auto}}
+/* 폰 첫 화면: 사진을 아래 줄까지 채워 작은 상담창이 글자를 가리지 않게 하고, 좁은 폰에서 윗줄 메뉴가 잘리지 않게 한다 */
+@media(max-width:767px){html .dih-hero{height:min(700px,max(520px,calc(100lvh - 152px)))}}
+@media(max-width:359px){#mobile_carousel_menu_0 a._fade_link{padding-left:0!important;padding-right:0!important}#mobile_carousel_menu_0{padding-left:1px!important;padding-right:0!important}}
 @media print{.dihq-m,.dihq-p,.dihq-t{display:none!important}}`;document.head.append(s);var n=0,iv=setInterval(function(){if(place()&&n>3||++n>40)clearInterval(iv)},250);place();
  function go(){setTimeout(function(){loadNew().catch(function(){bad=1;place()})},600)}document.readyState==='complete'?go():addEventListener('load',go);
  setTimeout(function(){if(!window.DecoChat&&(!root||$('app').hidden)&&btns.length&&!(Date.now()-(+mem.get('dihq_seen')||0)<30*864e5)&&!document.documentElement.classList.contains('dihu-typing')){tip(T?T.tip:'가격이 궁금하세요? 눌러 보세요');mem.set('dihq_seen',Date.now())}},10000)}
