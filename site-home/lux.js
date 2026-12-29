@@ -23,11 +23,12 @@ var n=0,hs=setInterval(function(){F.forEach(function(p,i){if(!p.ok)say(p,{event:
 window.addEventListener('message',function(e){var p=F.filter(function(x){return x.f.contentWindow===e.source})[0];if(!p)return;var d;try{d=typeof e.data==='string'?JSON.parse(e.data):e.data}catch(_){return}if(!d)return;
 if(!p.ok){p.ok=1;cmd(p,'unloadModule',['captions'])}
 var c=d.info&&d.info.currentTime;if(typeof c!=='number')return;p.ct=c;var i=F.indexOf(p),o=F[1-i];
-if(!p.t&&c>p.s+.2)p.t=Date.now();
-if(act<0){if(i===0&&p.t&&Date.now()-p.t>3800){act=0;p.f.classList.add('on')}else if(c>=p.e-.3){cmd(p,'seekTo',[p.s,true])}else return}
-if(i!==act){if(!prep&&p.t&&Date.now()-p.t>3000&&c>p.s+1){cmd(p,'pauseVideo')}return}
-if(!prep&&o.ok&&c>=p.e-3){prep=1;cmd(o,'seekTo',[o.s,true]);cmd(o,'playVideo')}
-if(c>=p.e-1.1){if(prep&&o.ct>=o.s+.3&&o.ct<o.s+4){act=1-act;prep=0;o.f.classList.add('on');p.f.classList.remove('on');setTimeout(function(){cmd(p,'pauseVideo')},1500)}else if(c>=p.e){prep=0;cmd(p,'seekTo',[p.s,true])}}
+if(!p.t&&c>p.s+.2){p.t=Date.now();cmd(p,'setPlaybackRate',[.75])}
+if(act<0){if(i===0&&p.t&&Date.now()-p.t>3800&&c<p.e-2){act=0;p.f.classList.add('on')}else if(c>=p.e)cmd(p,'seekTo',[p.s,true]);return}
+if(i!==act){if(c>=p.e||c<p.s-1)cmd(p,'seekTo',[p.s,true]);return}
+if(!prep&&o.t&&c>=p.e-1.9){prep=1;cmd(o,'seekTo',[o.s,true])}
+if(prep&&c>=p.e-1&&o.ct>=o.s+.2&&o.ct<o.s+3){act=1-act;prep=0;o.f.classList.add('on');p.f.classList.remove('on')}
+else if(c>=p.e){prep=0;cmd(p,'seekTo',[p.s,true])}
 })}
 /* 메뉴에 Price */
 function menu(){all('.viewport-nav.desktop').forEach(function(v){all('li',v).forEach(function(li){
