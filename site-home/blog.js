@@ -1,0 +1,34 @@
+/* 데코인홈 블로그 글 카드 (12/29). 메인은 시공 사례 칸 안, 지역 화면은 블로그 시공 후기 칸 앞. 순서는 대표님이 정하신 순위 */
+(function(){
+var B='https://blog.naver.com/',I='https://decoinhome.github.io/decoinhome-grant-web/site-img/';
+var P=[
+['b1','decoinhomekr/224530654450','양산 · 34평','금호리첸시아','전동 커튼, 콤비 블라인드'],
+['b2','tenyearswar/224522976539','창원 성주 · 40평','유니온빌리지','커튼'],
+['b3','firstchul2/224532718989','진주 금산 · 단독주택','송백 힐링타운','커튼'],
+['b4','decoinhome_jinju/224532910466','창원 상남 · 64평','힐스테이트 센트럴','콤비 블라인드, 암막 커튼'],
+['b5','tenyearswar/224522939575','창원 대상 · 41평','힐스테이트 더퍼스트','커튼'],
+['b6','decoinhome_jinju/224532946032','진주 동진로','푸른빌','거실, 침실 커튼'],
+['b7','decoinhome/224530638554','창원 상남 · 79평','아크로타워','커튼, 블라인드']];
+var p=location.pathname.replace(/\/+$/,''),M={'':[0,1,2,3],'/index':[0,1,2,3],'/home':[0,1,2,3],'/changwon-curtain-blind':[1,3,4,6],'/jinju-curtain-blind':[2,5],'/yangsan-curtain-blind':[0]}[p];
+if(!M||document.getElementById('dih-bp'))return;
+var main=M[0]===0&&M.length===4;
+var c='#dih-bp{font-family:"Noto Sans KR",sans-serif;color:#1e2124;text-align:left}#dih-bp *{box-sizing:border-box;word-break:keep-all;letter-spacing:normal}'
++'#dih-bp.m{margin:72px 0 0}#dih-bp.r{background:#fff;padding:88px 20px 0}#dih-bp .x{max-width:1180px;margin:auto}#dih-bp.m .x{max-width:none}'
++'#dih-bp h3{font:400 34px/1.4 "Noto Serif KR",serif;margin:0 0 30px;padding:0;color:#1e2124}'
++'#dih-bp .g{display:grid;grid-template-columns:repeat(4,1fr);gap:36px 22px}#dih-bp .g.n2,#dih-bp .g.n1{grid-template-columns:repeat(2,1fr)}'
++'#dih-bp a{display:block;text-decoration:none;color:#1e2124;min-width:0}#dih-bp img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}'
++'#dih-bp .g.n1 a{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:0 44px;align-items:center}'
++'#dih-bp small{display:block;font-size:16px;line-height:1.5;color:#1b5f75;margin-top:16px}#dih-bp b{display:block;font:500 23px/1.4 "Noto Serif KR",serif;margin-top:3px}'
++'#dih-bp em{display:block;font-style:normal;font-size:17px;line-height:1.55;color:#55585c;margin-top:4px}#dih-bp i{display:inline-block;font-style:normal;font-weight:700;font-size:17px;line-height:1.5;color:#1b5f75;border-bottom:1px solid #1b5f75;margin-top:10px}'
++'@media(max-width:1000px){#dih-bp .g{grid-template-columns:1fr 1fr}}'
++'@media(max-width:700px){#dih-bp.m{margin-top:56px}#dih-bp.r{padding:64px 20px 0}#dih-bp h3{font-size:27px;margin-bottom:14px}#dih-bp .g,#dih-bp .g.n2,#dih-bp .g.n1{grid-template-columns:1fr;gap:0;border-top:1px solid #d9dada}#dih-bp a,#dih-bp .g.n1 a{display:grid;grid-template-columns:128px 1fr;gap:0 16px;align-items:center;padding:18px 0;border-bottom:1px solid #d9dada}#dih-bp img{aspect-ratio:1}#dih-bp small{margin-top:0}#dih-bp b{font-size:20.5px}#dih-bp i{margin-top:6px}}'
++'@media(max-width:374px){#dih-bp a,#dih-bp .g.n1 a{grid-template-columns:104px 1fr;gap:0 14px}}';
+function go(){
+if(document.getElementById('dih-bp'))return;
+var at=main?document.querySelector('.dih-pf .dih-pf__blog'):document.getElementById('blog-reviews');if(!at)return;
+var s=document.createElement('style');s.textContent=c;document.head.appendChild(s);
+var d=document.createElement(main?'div':'section');d.id='dih-bp';d.className=main?'m':'r';
+d.innerHTML='<div class="x"><h3>블로그로 자세히 보는 시공 이야기</h3><div class="g n'+M.length+'">'+M.map(function(k){var a=P[k];return '<a href="'+B+a[1]+'" target="_blank" rel="noopener"><img src="'+I+a[0]+'.jpg" alt="'+a[3]+' '+a[4]+'" loading="lazy" width="720" height="540"><span><small>'+a[2]+'</small><b>'+a[3]+'</b><em>'+a[4]+'</em><i>블로그에서 보기</i></span></a>'}).join('')+'</div></div>';
+at.parentNode.insertBefore(d,at)}
+go();if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);
+})();
