@@ -9,9 +9,9 @@ var P=[
 ['c5','tenyearswar/224522939575','창원 대상 · 41평','힐스테이트 더퍼스트','커튼'],
 ['c6','decoinhome_jinju/224532946032','진주 동진로','푸른빌','거실, 침실 커튼'],
 ['c7','decoinhome/224530638554','창원 상남 · 79평','아크로타워','커튼, 블라인드'],
-['c8','decoinhome_busan/224444014067','부산 명지 · 45평','더샵 퍼스트월드 3단지','거실 쉬폰 커튼'],
+['c10','decoinhome_busan/224466269142','부산 화명 · 32평','경남아너스빌','화이트 우드 블라인드'],
 ['c9','decoinhome_busan/224466273737','부산 명지 · 45평','삼정그린코아 더베스트','거실 커튼, 주방 블라인드']];
-var p=location.pathname.replace(/\/+$/,''),H=[0,7,3,1,2],M={'':H,'/index':H,'/home':H,'/changwon-curtain-blind':[4,3,1,6],'/jinju-curtain-blind':[2,5],'/busan-curtain-blind':[7,8],'/yangsan-curtain-blind':[0]}[p];
+var p=location.pathname.replace(/\/+$/,''),H=[0,8,3,1,2],M={'':H,'/index':H,'/home':H,'/changwon-curtain-blind':[4,3,1,6],'/jinju-curtain-blind':[2,5],'/busan-curtain-blind':[8,7],'/yangsan-curtain-blind':[0]}[p];
 if(!M||document.getElementById('dih-bp'))return;
 var main=M===H,z=M.length>1,o=M,room=window.DIHBP!=='a';
 var c='#dih-bp{font-family:"Noto Sans KR",sans-serif;color:#1e2124;text-align:left}#dih-bp *{box-sizing:border-box;word-break:keep-all;letter-spacing:normal}'
