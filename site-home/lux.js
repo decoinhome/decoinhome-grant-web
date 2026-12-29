@@ -60,7 +60,7 @@ window.addEventListener('beforeprint',function(){all('.lux-rv').forEach(function
 /* 예전 코드가 태그에 직접 적어 둔 색과 글씨체는 휴대폰 한국어에서만 지움 */
 var K=['color','background','background-color','border','border-color','border-top-color','border-bottom-color','font-family','font-weight','border-radius'];
 function bare(e){if(!e.style||e.closest('.dih-cu,.dihx-mb,.dihx-fb'))return;K.forEach(function(k){if(e.style.getPropertyPriority(k)==='important')e.style.removeProperty(k)})}
-var mo;function strip(){if(fo||!ph.matches)return;all('body [style*="important"]').forEach(bare);if(!mo&&document.body){mo=new MutationObserver(function(m){m.forEach(function(x){var t=x.target;if(ph.matches&&/important/.test(t.getAttribute('style')||''))bare(t)})});mo.observe(document.body,{attributes:true,attributeFilter:['style'],subtree:true})}}
+function strip(){if(fo||!ph.matches)return;all('body [style*="important"]').forEach(bare)}
 function words(){if(p==='/Service')all('.sv-care__it p').forEach(function(e){if(e.textContent.indexOf('이사하실 때도 기존 커튼·블라인드를')===0)e.textContent='데코인홈에서 맞추신 커튼·블라인드를 새 집에서 쓸 수 있는지 확인해 드립니다.'})}
 function go(){strip();words();hero();menu();motor();move()}
 go();if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);window.addEventListener('load',go);[700,1800,4000,7500].forEach(function(t){setTimeout(go,t)});
