@@ -79,7 +79,7 @@ var NR=/#1b5f75|#269ebf|(27, ?95, ?117|38, ?158, ?191|22, ?78, ?96|22, ?35, ?63|
 function fixs(st){for(var i=0,a=[].slice.call(st),fill=/27, 95, 117|1b5f75/i.test(st.getPropertyValue('background-color'));i<a.length;i++){var k=a[i],v=st.getPropertyValue(k);if(v.search(NR)<0)continue;var c=(k==='color'||k==='--acc'||/^text-decoration/.test(k)||(k==='border-bottom-color'&&!fill));st.setProperty(k,v.replace(NR,function(m){var n=NV[m.toLowerCase().replace(/ /g,'')];return m.charAt(0)==='#'?(c?ACC:INK):(n||(c?'180,72,15':'43,37,34'))}),st.getPropertyPriority(k))}}
 /* 얇은 고딕(대표님 12/30 10:26 "얇은고딕해"): 명조 제목은 프리텐다드 300, 굵은 글씨는 500까지. 되돌리기는 face() 부르는 두 곳과 g2.css.py의 글씨체 줄을 지우기 */
 function face(st,inl){var f=st.getPropertyValue('font-family'),w=st.getPropertyValue('font-weight');
-if(/Serif (KR|SC|JP|Thai)|Cormorant|Playfair|Myeongjo|Batang|var\(--hf/i.test(f)){st.setProperty('--ff',f,'important');st.setProperty('font-weight','400','important');if(L0==='ko')st.setProperty('letter-spacing','-.02em','important')}
+if(/Serif (KR|SC|JP|Thai)|Cormorant|Playfair|Myeongjo|Batang|var\(--hf/i.test(f)){st.setProperty('--ff',L0==='th'?f.replace(/(,\s*serif)?$/,',"Noto Serif Thai",serif'):f,'important');st.setProperty('font-weight','400','important');if(L0==='ko')st.setProperty('letter-spacing','-.02em','important')}
 else{if(f&&!/--ff|--pt|inherit|icon|btm|FontAwesome/i.test(f))st.setProperty('--ff',PT,'important');if(inl&&f&&st.getPropertyPriority('font-family')&&!/--ff|--pt|Pretendard|icon|btm|FontAwesome/i.test(f))st.setProperty('font-family',PT,'important');if(w==='bold'||+w>=600)st.setProperty('font-weight','500',st.getPropertyPriority('font-weight'))}}
 function rules(l){for(var i=0;i<l.length;i++){if(l[i].style&&l[i].type===1){fixs(l[i].style);face(l[i].style)}if(l[i].cssRules&&l[i].cssRules.length)rules(l[i].cssRules)}}
 /* 화면 전체를 한 가지 규칙으로: 오렌지는 상담 단추에만, 링크는 먹색 밑줄, 바탕은 흰색과 따뜻한 흰색 둘, 모서리는 각지게, 작은 글씨는 15px부터 */
@@ -96,6 +96,7 @@ if(btn&&bg!==INKR&&bg!==ACCR&&parseFloat(c.borderTopWidth)&&(c.borderBottomColor
 else if(c.borderBottomColor===ACCR&&parseFloat(c.borderBottomWidth)&&bg!==ACCR)set('border-bottom-color',INK);
 if(btn&&parseFloat(c.borderTopLeftRadius)>2&&parseFloat(c.borderTopLeftRadius)<900&&e.offsetWidth>70)set('border-radius','0');
 if(!own)return;
+if(+c.fontWeight<400)set('font-weight','400');
 if(!e.closest('footer,.footer,.footer-section,.lt3__st')){var g=lum(c.color);if(g>75&&g<135&&c.color!==ACCR&&c.color!=='rgb(101, 79, 61)'&&!e.closest('a,button'))set('color','#4a433e')}
 if(c.color===ACCR&&bg!==ACCR)set('color',e.closest('a,button,summary')&&!/^[A-Z .&·\d]+$/.test(e.textContent.trim())&&!/meta|tg\b|tag/.test(e.className)?INK:'#654f3d');
 if(z<23.5&&!/^H[12]$/.test(e.tagName)&&/Serif|Cormorant/.test(c.fontFamily.split(',')[0]))set('--ff',PT);
